@@ -1,0 +1,14 @@
+public class HelloApp {
+
+    public static void main(String[] args) {
+        // Default value if no arguments are provided
+        String names = "World";
+
+        // If names are provided, join them with a comma and space
+        if (args.length > 0) {
+            names = String.join(", ", args);
+        }
+
+        System.out.println("Hello, " + names + "!");
+    }
+}
